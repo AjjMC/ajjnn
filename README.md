@@ -73,4 +73,4 @@ The currently loaded model's architecture and parameters are stored in the ``ajj
 
 ## License
 
-Made by Ajj and published under the MIT license. Please share the repository link.
+Made by Ajj and published under the MIT License. Please share the repository link.
