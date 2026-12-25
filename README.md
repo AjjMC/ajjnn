@@ -8,15 +8,6 @@
 >
 > **For any queries, please use the issues section.**
 
-<p align = "center">
-  <img src="repo/demo_digits.gif" width="250">
-  <img src="repo/demo_letters.gif" width="250">
-</p>
-
-<p align = "center">
-  <i>Handwritten digit and letter classification models.</i>
-</p>
-
 ## Overview
 
 This datapack allows mapmakers to deploy neural networks of arbitrary widths and depths in Minecraft. It functions as a black box that performs inference dynamically for a given model, and the user is not expected to modify any files. A Python script is provided, converting trained PyTorch models to standalone mcfunction files used to load them into the game.
